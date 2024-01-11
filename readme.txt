@@ -1,4 +1,4 @@
---Readme document for *author*--
+--Readm document for *author*--
 
 A reminder on academic integrity, as described in the syllabus.
 
