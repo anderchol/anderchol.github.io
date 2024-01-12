@@ -1,4 +1,4 @@
---Readme document for *author*--
+--Readme document for Anderson Olson--
 
 A reminder on academic integrity, as described in the syllabus.
 
@@ -11,7 +11,7 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 1. How many assignment points do you believe you completed (replace the *'s with your numbers)?
 
 */13
-- */1 Readme
+- 1/1 Readme
 - */2 Basic HTML content
 - */2 Basic CSS styling
 - */2 Advanced feature
@@ -34,7 +34,7 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 
 
 3. How long, in hours, did it take you to complete this assignment?
-
+.5
 
 
 4. What online resources did you consult when completing this assignment? (list specific URLs)
