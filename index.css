@@ -2,7 +2,28 @@
     font-family: "american typewriter", serif;
     background-color: #274472;
     color: white;
-    margin-right: 50px;
-    margin-left: 50px;
+    font-size: larger;
+}
+main {
+    padding-top: 10%;
 }
 
+section {
+    display: flex;
+    justify-content: space-between;
+}
+
+article {
+    flex: 2;
+    padding: 5%;
+}
+
+aside {
+    flex: 1;
+    padding: 5%;
+}
+
+img {
+    max-width: 80%;
+    max-height: 80%;
+}
