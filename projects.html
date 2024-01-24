@@ -6,12 +6,14 @@
     <meta name="description" content="description of your page">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="index.css" rel="stylesheet">
-
+    <!--Bootstrap CSS-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
           integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
     <title>Anderson Olson Portfolio</title>
 </head>
+
 <body class="myBody">
+    <!--Navigation bar, will be stuck to the top of screen-->
     <nav class="navbar navbar-expand-lg bg-primary-subtle sticky-top">
         <div class="container-fluid ">
             <a class="navbar-brand" href="index.html" style="font-size: xx-large; color: #274472">Anderson Olson</a>
@@ -34,58 +36,63 @@
             </div>
         </div>
     </nav>
-<main class="container">
-    <div class="row justify-content-lg-center gy-5">
-        <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
-            <h2>ZotTier</h2>
-            <h3>WebJam 2023</h3>
-            <h4 style="font-style: italic">Irvine, CA Nov 2023</h4>
-            <p class="text-start">● Engineered a website that lets users easily build their own tier lists on select
-                topics, then compiles and displays the overall consensus from all the user submissions, during this
-                4-day web jam.<br>
-                ● Implemented the frontend using React and TypeScript, ensuring smooth multi-page navigation and
-                providing users with an intuitive platform for crafting tier lists, populated by data from the backend
-                which utilizes Express.js, Node.js, and MySQL.</p>
-            <div class="text-center"><a href="https://github.com/PatentedSkinnerBurgers/ZotTier" target="_blank"
-                                        rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg mx-auto
-                                        border" style="color: white">GitHub</a></div>
+    <!--Displays three projects in vertical scroll down method-->
+    <main class="container">
+        <div class="row justify-content-lg-center gy-5">
+            <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
+                <h2>ZotTier</h2>
+                <h3>WebJam 2023</h3>
+                <h4 style="font-style: italic">Irvine, CA Nov 2023</h4>
+                <p class="text-start">● Engineered a website that lets users easily build their own tier lists on select
+                    topics, then compiles and displays the overall consensus from all the user submissions, during this
+                    4-day web jam.<br>
+                    ● Implemented the frontend using React and TypeScript, ensuring smooth multi-page navigation and
+                    providing users with an intuitive platform for crafting tier lists, populated by data from the backend
+                    which utilizes Express.js, Node.js, and MySQL.</p>
+                <!--each section will have a button that opens up the git repo-->
+                <div class="text-center"><a href="https://github.com/PatentedSkinnerBurgers/ZotTier" target="_blank"
+                                            rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg mx-auto
+                                            border" style="color: white">GitHub</a></div>
+            </article>
+        </div>
+        <br><br><br> <!--Use br to separate fields-->
 
-        </article>
-    </div>
-    <br><br><br>
-    <div class="row justify-content-lg-center gy-5">
-        <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
-            <h2>PetrGen</h2>
-            <h3>Hack at UCI 2023</h3>
-            <h4 style="font-style: italic">Irvine, CA Feb 2023</h4>
-            <p class="text-start">● Created a program that generates images of different versions of the UCI mascot,
-                Peter the Anteater from text with 3 other teammates by utilizing Neural Networks.<br>
-                ● Facilitated the scraping of posts from Instagram accounts that had valid images, using Python, that
-                were then stored into a JSON file to be fed to the Gradio AI software</p>
-            <div class="text-center"><a href="https://github.com/AOlson523/PetrGen" target="_blank"
-                                        rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg mx-auto
-                                        border" style="color: white">GitHub</a></div>
+        <div class="row justify-content-lg-center gy-5">
+            <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
+                <h2>PetrGen</h2>
+                <h3>Hack at UCI 2023</h3>
+                <h4 style="font-style: italic">Irvine, CA Feb 2023</h4>
+                <p class="text-start">● Created a program that generates images of different versions of the UCI mascot,
+                    Peter the Anteater from text with 3 other teammates by utilizing Neural Networks.<br>
+                    ● Facilitated the scraping of posts from Instagram accounts that had valid images, using Python, that
+                    were then stored into a JSON file to be fed to the Gradio AI software</p>
+                <div class="text-center"><a href="https://github.com/AOlson523/PetrGen" target="_blank"
+                                            rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg mx-auto
+                                            border" style="color: white">GitHub</a></div>
+            </article>
+        </div>
+        <br><br><br>
 
-        </article>
-    </div>
-    <br><br><br>
-    <div class="row justify-content-lg-center gy-5">
-        <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
-            <h2>UCI Club Directory</h2>
-            <h3>ZotHacks 2022</h3>
-            <h4 style="font-style: italic">Irvine, CA Nov 2022</h4>
-            <p class="text-start">● Constructed an improved club directory for more accurate look‑ups, in a team of 5,
-                for this beginner hackathon.<br>
-                ● Compiled HTML data, via web scraping, from our school’s Campus Groups website using Beautiful Soup
-                and then sorting through that website’s code to create a JSON file to be sent to our front end, created
-                with CSS and JavaScript.</p>
-            <div class="text-center"><a href="https://github.com/ahdelato/ZotHacks-Project-Team-13" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg mx-auto border" style="color: white">GitHub</a></div>
-
-        </article>
-    </div>
-</main>
-
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+        <div class="row justify-content-lg-center gy-5">
+            <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
+                <h2>UCI Club Directory</h2>
+                <h3>ZotHacks 2022</h3>
+                <h4 style="font-style: italic">Irvine, CA Nov 2022</h4>
+                <p class="text-start">● Constructed an improved club directory for more accurate look‑ups, in a team of 5,
+                    for this beginner hackathon.<br>
+                    ● Compiled HTML data, via web scraping, from our school’s Campus Groups website using Beautiful Soup
+                    and then sorting through that website’s code to create a JSON file to be sent to our front end, created
+                    with CSS and JavaScript.</p>
+                <div class="text-center"><a href="https://github.com/ahdelato/ZotHacks-Project-Team-13" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="btn btn-outline-secondary btn-lg mx-auto border"
+                                            style="color: white">GitHub</a></div>
+            </article>
+        </div>
+    </main>
+    <!--Bootstrap JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
 </body>
 </html>
