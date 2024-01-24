@@ -58,14 +58,19 @@ in the Resources section.
 4. What online resources did you consult when completing this assignment? (list specific URLs)
 
 https://www.freecodecamp.org/news/how-to-use-html-to-open-link-in-new-tab/
-https://getbootstrap.com/
 http://inf133.markbaldw.in/slides/slides.html?file=wk2.html
-http://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html#visual-audio-contrast-contrast-
-resources-head
+http://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html#visual-audio-contrast-contrast-resources-head
+https://getbootstrap.com/ (I am liking this whole documentation but below are some pages I was on more):
+https://getbootstrap.com/docs/5.3/layout/grid/#example
+https://getbootstrap.com/docs/5.3/layout/columns/
+https://getbootstrap.com/docs/5.3/layout/gutters/
+https://getbootstrap.com/docs/5.3/components/navbar/
+https://getbootstrap.com/docs/5.3/components/buttons/#base-class
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 I consulted and discussed with Sean Fong, Bryant Pham, Jesse Davis, and Wilson Gip.
-
+We mainly discussed the difference between rem, px, and em. We also looked at each-other's layouts to check if they were
+suitable.
 
 6. Is there anything special we need to know in order to run your code?
 Open the index.html file to access the landing page; only way to return to landing page is to click on "Anderson Olson"
