@@ -1,18 +1,29 @@
+/*sets the font and background for the body*/
 .myBody {
     font-family: "american typewriter", serif;
     background-color: #274472;
-    color: white;
+    color: seashell;
     font-size: larger;
 }
+
+/*sets the font of the navbar items*/
 .myNavItems {
     font-size: x-large;
 }
+
+
 main {
     padding-top: 10%;
 }
 
+
 img {
     max-width: 80%;
     max-height: 80%;
+}
+
+/*used when a page is selected, colors tab in nav white*/
+#selected {
+    color: white;
 }
 

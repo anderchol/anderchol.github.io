@@ -10,30 +10,40 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 
 1. How many assignment points do you believe you completed (replace the *'s with your numbers)?
 
-*/13
+13/13
 - 1/1 Readme
 - 2/2 Basic HTML content
 - 2/2 Basic CSS styling
-- */2 Advanced feature
-- */3 Responsive layout
-- */1 Passes validation checks
+- 2/2 Advanced feature
+- 3/3 Responsive layout
+- 1/1 Passes validation checks
 - 2/2 Embraces spirit of the assignment
 
 2. What (a) basic features, (b) CSS features, and (c) advanced features did you include in your portfolio?
 
 (a) Basic features
 
+ -At least one image, with descriptive alt attribute(s)
+ -Appropriate headings and paragraph text
+ -Links to external page(s)
+ -Multiple pages, with appropriate navigation between them
+ -Semantic HTML tags like aside or footer
 
 
 (b) CSS features
 
+-Modifying padding and margins to indent content and enhance readability
+-Modifying link, text color, or other colors to be visually appealing, perhaps with one of the pallette creators in the Resources section.
+-Leveraging Bootstrap CSS helpers such as image shapes and table layouts to display content in a more interesting manner
 
 
 (c) Advanced features
 
+-Creating a more complex page layout, such as including a sidebar or navigation bar
 
 
 3. How long, in hours, did it take you to complete this assignment?
+
 8 hours
 
 
@@ -42,6 +52,7 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 https://www.freecodecamp.org/news/how-to-use-html-to-open-link-in-new-tab/
 https://getbootstrap.com/
 http://inf133.markbaldw.in/slides/slides.html?file=wk2.html
+http://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html#visual-audio-contrast-contrast-resources-head
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 I consulted and discussed with Sean Fong, Bryant Pham, Jesse Davis, and Wilson Gip.
