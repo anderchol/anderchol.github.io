@@ -18,14 +18,14 @@ EMAIL: olsonac@uci.edu
 </head>
 <body class="myBody">
 
-  <nav class="navbar navbar-expand-lg bg-primary-subtle text-center container ">
+  <nav class="navbar navbar-expand-lg bg-primary-subtle sticky-top">
     <div class="container-fluid">
       <a class="navbar-brand" href="index.html" style="font-size: xx-large; color: #274472">Anderson Olson</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse myNavItems float-end" id="navbarNav">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <div class="collapse navbar-collapse myNavItems" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
             <li class="nav-item px-5">
               <a class="nav-link" href="aboutMe.html">About Me</a>
             </li>
@@ -40,17 +40,16 @@ EMAIL: olsonac@uci.edu
       </div>
   </nav>
 
-  <main>
-    <section>
-      <article>
+  <main class="container text-start">
+    <section class="row justify-content-evenly">
+      <article class="col col-3-auto">
         <h1>Hi! My name is Anderson Olson.</h1>
-        <h3 class="padding-start">I hope you enjoy my portfolio!</h3>
+        <h3 class="">I hope you enjoy my portfolio!</h3>
         <br><br><br>
-        <a href="aboutMe.html" >
-        <button type="button" class="btn btn-outline-info" style="font-size: x-large">Contact Info</button>
-        </a>
+        <a href="aboutMe.html" class="btn btn-outline-info btn-lg">Contact Info</a>
+
       </article>
-      <aside>
+      <aside class="col col-3-auto">
          <img src="rsrc/image-modified.png" alt="Anderson Olson in a suit, standing in Aldrich Park">
       </aside>
 
@@ -65,7 +64,5 @@ EMAIL: olsonac@uci.edu
 <!--  </p>-->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
 </body>
-<footer>
 
-</footer>
 </html>
