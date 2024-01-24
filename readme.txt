@@ -12,12 +12,12 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 
 */13
 - 1/1 Readme
-- */2 Basic HTML content
-- */2 Basic CSS styling
+- 2/2 Basic HTML content
+- 2/2 Basic CSS styling
 - */2 Advanced feature
 - */3 Responsive layout
 - */1 Passes validation checks
-- */2 Embraces spirit of the assignment
+- 2/2 Embraces spirit of the assignment
 
 2. What (a) basic features, (b) CSS features, and (c) advanced features did you include in your portfolio?
 
@@ -34,15 +34,17 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 
 
 3. How long, in hours, did it take you to complete this assignment?
-.5
+8 hours
 
 
 4. What online resources did you consult when completing this assignment? (list specific URLs)
 
-
+https://www.freecodecamp.org/news/how-to-use-html-to-open-link-in-new-tab/
+https://getbootstrap.com/
+http://inf133.markbaldw.in/slides/slides.html?file=wk2.html
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
-
+I consulted and discussed with Sean Fong, Bryant Pham, Jesse Davis, and Wilson Gip.
 
 
 6. Is there anything special we need to know in order to run your code?
