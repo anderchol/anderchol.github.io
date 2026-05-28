@@ -102,7 +102,6 @@ h1, h2 {
   color: var(--amber) !important;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  animation: flicker 8s infinite;
 }
 
 .nav-link {
