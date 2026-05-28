@@ -1,98 +1,344 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="author" content="Anderson Olson">
-    <meta name="description" content="description of your page">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="index.css" rel="stylesheet">
-    <!--Bootstrap CSS-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-          integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <title>Anderson Olson Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="author" content="Anderson Olson">
+  <meta name="description" content="Projects — Anderson Olson">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link href="index.css" rel="stylesheet">
+  <title>Anderson Olson Portfolio</title>
 </head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Anderson Olson</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item px-5"><a class="nav-link" href="aboutMe.html">About Me</a></li>
+          <li class="nav-item px-5"><a class="nav-link" href="projects.html" id="selected">Projects</a></li>
+          <li class="nav-item px-5"><a class="nav-link" href="exp.html">Experience</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-<body class="myBody">
-    <!--Navigation bar, will be stuck to the top of screen-->
-    <nav class="navbar navbar-expand-lg bg-primary-subtle sticky-top">
-        <div class="container-fluid ">
-            <a class="navbar-brand" href="index.html" style="font-size: xx-large; color: #274472">Anderson Olson</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+  <!-- Bootstrap Modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title" id="projectModalLabel"></h5>
+            <p class="modal-subtitle mb-0" id="modalSubtitle"></p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <!-- Bootstrap Carousel inside modal -->
+          <div id="modalCarousel" class="carousel slide mb-3" data-bs-ride="false">
+            <div class="carousel-indicators" id="modalCarouselIndicators"></div>
+            <div class="carousel-inner" id="modalCarouselInner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#modalCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
             </button>
-            <div class="collapse navbar-collapse myNavItems" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item px-5">
-                        <a class="nav-link" href="aboutMe.html" >About Me</a>
-                    </li>
-                    <li class="nav-item px-5">
-                        <a class="nav-link" href="projects.html" id="selected">Projects</a>
-                    </li>
-                    <li class="nav-item px-5">
-                        <a class="nav-link" href="exp.html">Experience</a>
-                    </li>
-                </ul>
+            <button class="carousel-control-next" type="button" data-bs-target="#modalCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+          <p id="modalDesc"></p>
+          <div class="tag-list" id="modalTags"></div>
+        </div>
+          <a href="#" id="modalLink" class="btn btn-outline-primary" target="_blank" rel="noopener" style="display:none;">GitHub</a>
+          <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">[ close ]</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- Blossom Data -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="Blossom Data"
+        data-subtitle="AI EdTech Platform · Capstone Jan–Jun 2025"
+        data-desc="Architected backend infrastructure managing RDS PostgreSQL schema and processing 100+ complex documents — same pattern used in live-service game telemetry and player-data pipelines. Built Flask middleware and RESTful API endpoints connecting React frontend with OpenAI services, cutting document processing time by 50%. Deployed on AWS supporting 10 concurrent users at 99% uptime via CI/CD pipelines."
+        data-tags="AWS,PostgreSQL,Python,Flask,React,OpenAI,CI/CD"
+        data-link=""
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>Blossom Data</h2>
+        <h3>AI EdTech Platform — Capstone</h3>
+        <h4 style="font-style:italic">Jan 2025 – Jun 2025</h4>
+        <p class="text-start">● Architected backend infrastructure managing PostgreSQL schema, cutting document processing time by 50%.<br>
+        ● Built Flask middleware and RESTful API endpoints connecting React frontend with OpenAI services.<br>
+        ● Deployed on AWS at 99% uptime via CI/CD pipelines.</p>
+        <div class="tag-list"><span class="tag">AWS</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">React</span><span class="tag">OpenAI</span></div>
+      </article>
+    </div>
+    <br><br><br>
+
+    <!-- Fabflix -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="Fabflix"
+        data-subtitle="Full-Stack Movie Platform · Fall 2024"
+        data-desc="Designed and deployed a full-stack platform using Java Servlets and RESTful architecture backed by MySQL on AWS. Containerized with Docker + Kubernetes and load tested to 122 requests/second with 79 ms average response time across 10 concurrent threads at 0.86% error rate — demonstrating multiplayer-grade scalability."
+        data-tags="Java,MySQL,AWS,Docker,Kubernetes,JMeter"
+        data-link=""
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>Fabflix</h2>
+        <h3>Full-Stack Movie Platform with Load Testing</h3>
+        <h4 style="font-style:italic">Sep 2024 – Dec 2024</h4>
+        <p class="text-start">● Load tested to 122 req/s with 79 ms avg response time at 0.86% error rate.<br>
+        ● Containerized with Docker + Kubernetes on AWS with horizontal scaling patterns.</p>
+        <div class="tag-list"><span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">JMeter</span></div>
+      </article>
+    </div>
+    <br><br><br>
+
+    <!-- Distributed Search Engine -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="Distributed Search Engine"
+        data-subtitle="Team of 4 · Fall 2023"
+        data-desc="Led a team of 4 to crawl and index 50,000+ web pages, implement inverted indexing with PageRank and tf-idf ranking, and deliver sub-300 ms query response times. Debugged indexing accuracy issues, achieving 88% relevance under production constraints."
+        data-tags="Python,BeautifulSoup,lxml,PageRank,tf-idf,Inverted Index"
+        data-link=""
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>Distributed Search Engine</h2>
+        <h3>Team of 4</h3>
+        <h4 style="font-style:italic">Oct 2023 – Dec 2023</h4>
+        <p class="text-start">● Crawled and indexed 50,000+ web pages with inverted indexing, PageRank, and tf-idf ranking.<br>
+        ● Delivered sub-300 ms query response times with 88% relevance accuracy.</p>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">BeautifulSoup</span><span class="tag">PageRank</span><span class="tag">tf-idf</span></div>
+      </article>
+    </div>
+    <br><br><br>
+
+    <!-- Kloset -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="Kloset"
+        data-subtitle="AI Recommendation App · Jan–Mar 2024"
+        data-desc="Built a GPT-4 powered mobile app in 10 weeks with a Firestore database, Flask API server, and Expo React Native frontend — 4-second average AI response time. End-to-end mobile + backend integration akin to in-game AI companion features."
+        data-tags="Python,Flask,Firebase,React Native,TypeScript,Expo,GPT-4"
+        data-link=""
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>Kloset</h2>
+        <h3>AI-Powered Wardrobe Recommendation App</h3>
+        <h4 style="font-style:italic">Jan 2024 – Mar 2024</h4>
+        <p class="text-start">● Built a GPT-4 powered mobile app in 10 weeks with 4-second average AI response time.<br>
+        ● Firestore database, Flask API server, and Expo React Native frontend.</p>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Firebase</span><span class="tag">React Native</span><span class="tag">GPT-4</span></div>
+      </article>
+    </div>
+    <br><br><br>
+
+    <!-- ZotTier -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="ZotTier"
+        data-subtitle="WebJam 2023 · Nov 2023"
+        data-desc="Engineered a full-stack web app aggregating 80+ concurrent user submissions into consensus tier-list rankings with real-time data updates. Completed in a 2-day sprint demonstrating rapid prototyping speed and live-data synchronization."
+        data-tags="TypeScript,React,Node.js,Express.js,MySQL"
+        data-link="https://github.com/PatentedSkinnerBurgers/ZotTier"
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>ZotTier</h2>
+        <h3>WebJam 2023</h3>
+        <h4 style="font-style:italic">Nov 2023</h4>
+        <p class="text-start">● Real-time tier list builder aggregating 80+ concurrent user submissions into consensus rankings.<br>
+        ● Full-stack with React, Node.js, Express.js, and MySQL — completed in a 2-day sprint.</p>
+        <div class="tag-list"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MySQL</span></div>
+        <div class="text-center mt-2">
+          <a href="https://github.com/PatentedSkinnerBurgers/ZotTier" target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline-secondary btn-lg" onclick="event.stopPropagation()">GitHub</a>
+        </div>
+      </article>
+    </div>
+    <br><br><br>
+
+    <!-- Custom Memory Allocator -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="Custom Memory Allocator"
+        data-subtitle="Systems Programming · May 2023"
+        data-desc="Implemented malloc(), free(), and realloc() in C with dynamic block coalescing — direct low-level systems experience critical for game engine memory management and performance-sensitive gameplay code."
+        data-tags="C,Memory Management,Systems Programming"
+        data-link=""
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>Custom Memory Allocator</h2>
+        <h3>Systems Programming</h3>
+        <h4 style="font-style:italic">May 2023</h4>
+        <p class="text-start">● Implemented malloc(), free(), and realloc() in C with dynamic block coalescing.<br>
+        ● Low-level systems experience directly applicable to game engine memory management.</p>
+        <div class="tag-list"><span class="tag">C</span><span class="tag">Memory Management</span><span class="tag">Systems</span></div>
+      </article>
+    </div>
+    <br><br><br>
+
+    <!-- PetrGen -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="PetrGen"
+        data-subtitle="Hack at UCI 2023 · Feb 2023"
+        data-desc="Built and trained a text-to-image generator with 3 teammates on 400+ scraped image samples of the UCI mascot. Facilitated Instagram scraping via Python to build a JSON dataset fed to Gradio AI software."
+        data-tags="Python,Gradio,Neural Networks,Web Scraping,JSON"
+        data-link="https://github.com/AOlson523/PetrGen"
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>PetrGen</h2>
+        <h3>Hack at UCI 2023</h3>
+        <h4 style="font-style:italic">Feb 2023</h4>
+        <p class="text-start">● Text-to-image generator trained on 400+ scraped UCI mascot images using Neural Networks.<br>
+        ● Facilitated Instagram scraping via Python to build a JSON dataset for Gradio AI software.</p>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">Gradio</span><span class="tag">Neural Networks</span></div>
+        <div class="text-center mt-2">
+          <a href="https://github.com/AOlson523/PetrGen" target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline-secondary btn-lg" onclick="event.stopPropagation()">GitHub</a>
+        </div>
+      </article>
+    </div>
+    <br><br><br>
+
+    <!-- UCI Club Directory -->
+    <div class="row justify-content-lg-center gy-5">
+      <article class="rounded-3 border btn btn-outline-dark text-start"
+        data-bs-toggle="modal" data-bs-target="#projectModal"
+        data-title="UCI Club Directory"
+        data-subtitle="ZotHacks 2022 · Nov 2022"
+        data-desc="Constructed an improved club directory for UC Irvine's Campus Groups with more accurate lookups, built with a team of 5. Compiled HTML data via web scraping using Beautiful Soup, generating a JSON feed for a CSS/JavaScript frontend."
+        data-tags="Python,Beautiful Soup,JavaScript,CSS,JSON"
+        data-link="https://github.com/ahdelato/ZotHacks-Project-Team-13"
+        data-media='[]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <h2>UCI Club Directory</h2>
+        <h3>ZotHacks 2022</h3>
+        <h4 style="font-style:italic">Nov 2022</h4>
+        <p class="text-start">● Improved UCI club lookup with web scraping via Beautiful Soup and a JSON-fed JS frontend.<br>
+        ● Built with a team of 5 for a beginner hackathon.</p>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">Beautiful Soup</span><span class="tag">JavaScript</span></div>
+        <div class="text-center mt-2">
+          <a href="https://github.com/ahdelato/ZotHacks-Project-Team-13" target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline-secondary btn-lg" onclick="event.stopPropagation()">GitHub</a>
+        </div>
+      </article>
+    </div>
+
+  </main>
+
+  <footer>Anderson Olson &nbsp;·&nbsp; andersonolson28@gmail.com</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+          crossorigin="anonymous"></script>
+  <script>
+    const modalEl = document.getElementById('projectModal');
+
+    modalEl.addEventListener('show.bs.modal', function(e) {
+      const card = e.relatedTarget;
+
+      // Title / subtitle / desc / tags
+      document.getElementById('projectModalLabel').textContent = card.dataset.title;
+      document.getElementById('modalSubtitle').textContent     = card.dataset.subtitle;
+      document.getElementById('modalDesc').textContent         = card.dataset.desc;
+
+      document.getElementById('modalTags').innerHTML = card.dataset.tags.split(',').map(t =>
+        `<span class="tag">${t.trim()}</span>`
+      ).join('');
+
+      // GitHub link
+      const linkEl = document.getElementById('modalLink');
+      if (card.dataset.link) {
+        linkEl.href = card.dataset.link;
+        linkEl.style.display = 'inline-block';
+      } else {
+        linkEl.style.display = 'none';
+      }
+
+      // Build carousel from data-media JSON array
+      // Format: [{"type":"image","src":"rsrc/foo.png","caption":"optional"},
+      //          {"type":"video","src":"rsrc/demo.mp4","caption":"optional"}]
+      const media = JSON.parse(card.dataset.media || '[]');
+      const indicators = document.getElementById('modalCarouselIndicators');
+      const inner      = document.getElementById('modalCarouselInner');
+
+      indicators.innerHTML = '';
+      inner.innerHTML      = '';
+
+      if (media.length === 0) {
+        // No media yet — show placeholder as single slide
+        inner.innerHTML = `
+          <div class="carousel-item active">
+            <div class="modal-screenshot">
+              <div class="modal-screenshot-placeholder">[ no media yet ]</div>
             </div>
-        </div>
-    </nav>
-    <!--Displays three projects in vertical scroll down method-->
-    <main class="container">
-        <div class="row justify-content-lg-center gy-5">
-            <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
-                <h2>ZotTier</h2>
-                <h3>WebJam 2023</h3>
-                <h4 style="font-style: italic">Irvine, CA Nov 2023</h4>
-                <p class="text-start">● Engineered a website that lets users easily build their own tier lists on select
-                    topics, then compiles and displays the overall consensus from all the user submissions, during this
-                    4-day web jam.<br>
-                    ● Implemented the frontend using React and TypeScript, ensuring smooth multi-page navigation and
-                    providing users with an intuitive platform for crafting tier lists, populated by data from the backend
-                    which utilizes Express.js, Node.js, and MySQL.</p>
-                <!--each section will have a button that opens up the git repo-->
-                <div class="text-center"><a href="https://github.com/PatentedSkinnerBurgers/ZotTier" target="_blank"
-                                            rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg mx-auto
-                                            border" style="color: white">GitHub</a></div>
-            </article>
-        </div>
-        <br><br><br> <!--Use br to separate fields-->
+          </div>`;
+        // Hide prev/next controls when only one slide
+        modalEl.querySelectorAll('.carousel-control-prev, .carousel-control-next')
+          .forEach(b => b.style.display = 'none');
+      } else {
+        modalEl.querySelectorAll('.carousel-control-prev, .carousel-control-next')
+          .forEach(b => b.style.display = '');
 
-        <div class="row justify-content-lg-center gy-5">
-            <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
-                <h2>PetrGen</h2>
-                <h3>Hack at UCI 2023</h3>
-                <h4 style="font-style: italic">Irvine, CA Feb 2023</h4>
-                <p class="text-start">● Created a program that generates images of different versions of the UCI mascot,
-                    Peter the Anteater from text with 3 other teammates by utilizing Neural Networks.<br>
-                    ● Facilitated the scraping of posts from Instagram accounts that had valid images, using Python, that
-                    were then stored into a JSON file to be fed to the Gradio AI software</p>
-                <div class="text-center"><a href="https://github.com/AOlson523/PetrGen" target="_blank"
-                                            rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg mx-auto
-                                            border" style="color: white">GitHub</a></div>
-            </article>
-        </div>
-        <br><br><br>
+        media.forEach((item, i) => {
+          // Indicator dot
+          indicators.innerHTML += `
+            <button type="button" data-bs-target="#modalCarousel" data-bs-slide-to="${i}"
+              class="${i === 0 ? 'active' : ''}" aria-label="Slide ${i+1}"></button>`;
 
-        <div class="row justify-content-lg-center gy-5">
-            <article class="rounded-3 border btn btn-outline-dark text-start" style="color: seashell">
-                <h2>UCI Club Directory</h2>
-                <h3>ZotHacks 2022</h3>
-                <h4 style="font-style: italic">Irvine, CA Nov 2022</h4>
-                <p class="text-start">● Constructed an improved club directory for more accurate look‑ups, in a team of 5,
-                    for this beginner hackathon.<br>
-                    ● Compiled HTML data, via web scraping, from our school’s Campus Groups website using Beautiful Soup
-                    and then sorting through that website’s code to create a JSON file to be sent to our front end, created
-                    with CSS and JavaScript.</p>
-                <div class="text-center"><a href="https://github.com/ahdelato/ZotHacks-Project-Team-13" target="_blank"
-                                            rel="noopener noreferrer"
-                                            class="btn btn-outline-secondary btn-lg mx-auto border"
-                                            style="color: white">GitHub</a></div>
-            </article>
-        </div>
-    </main>
-    <!--Bootstrap JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
+          // Slide content
+          let mediaHtml = '';
+          if (item.type === 'video') {
+            mediaHtml = `
+              <video controls class="d-block w-100" style="aspect-ratio:16/9;object-fit:cover;background:#111009;">
+                <source src="${item.src}" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>`;
+          } else {
+            mediaHtml = `<img src="${item.src}" class="d-block w-100"
+              style="aspect-ratio:16/9;object-fit:cover;" alt="${item.caption || card.dataset.title}">`;
+          }
+
+          const caption = item.caption
+            ? `<div class="carousel-caption d-none d-md-block" style="background:rgba(0,0,0,0.5);border-radius:2px;">
+                <p style="font-size:0.72rem;letter-spacing:0.06em;text-transform:uppercase;margin:0;">${item.caption}</p>
+               </div>`
+            : '';
+
+          inner.innerHTML += `
+            <div class="carousel-item ${i === 0 ? 'active' : ''}">
+              ${mediaHtml}
+              ${caption}
+            </div>`;
+        });
+      }
+    });
+
+    // Pause any playing videos when modal closes
+    modalEl.addEventListener('hide.bs.modal', function() {
+      modalEl.querySelectorAll('video').forEach(v => v.pause());
+    });
+  </script>
 </body>
 </html>

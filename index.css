@@ -1,29 +1,395 @@
-/*sets the font and background for the body*/
-.myBody {
-    font-family: "american typewriter", serif;
-    background-color: #274472;
-    color: seashell;
-    font-size: larger;
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Oswald:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg:        #111009;
+  --surface:   #1a1710;
+  --surface2:  #211f13;
+  --border:    #3a3520;
+  --border2:   #524e30;
+  --amber:     #e8a030;
+  --amber-dim: #a06b18;
+  --amber-glow:#f5c060;
+  --amber-dark:#6b4510;
+  --text:      #f0d890;
+  --text-dim:  #9a8850;
+  --text-faint:#5a5030;
+}
+body::before {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.08) 2px,
+    rgba(0, 0, 0, 0.08) 4px
+  );
 }
 
-/*sets the font of the navbar items*/
-.myNavItems {
-    font-size: x-large;
+body {                                                                                  
+  font-family: 'Share Tech Mono', monospace;
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: larger;
+}
+
+/* scanline vignette on a single pseudo-element so it doesn't tile awkwardly */
+body::after {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background:
+    radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,0.55) 100%);
+  mix-blend-mode: multiply;
+}
+
+h1, h2 {
+  text-shadow:
+    1px 0 1px rgba(255, 80, 0, 0.15),
+   -1px 0 1px rgba(0, 180, 255, 0.15);
+}
+
+@keyframes flicker {
+  0%   { opacity: 1; }
+  3%   { opacity: 0.8; }
+  6%   { opacity: 1; }
+  40%  { opacity: 1; }
+  41%  { opacity: 0.6; }
+  42%  { opacity: 1; }
+  43%  { opacity: 0.75; }
+  44%  { opacity: 1; }
+  76%  { opacity: 1; }
+  77%  { opacity: 0.5; }
+  78%  { opacity: 1; }
+  79%  { opacity: 0.85; }
+  80%  { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+@keyframes blink-cursor {
+  0%, 100% { border-right-color: var(--amber); }
+  50%      { border-right-color: transparent; }
+}
+
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid var(--amber); /* the cursor */
+  width: 0;
+  animation:
+    typing        3s steps(30, end) forwards,
+    blink-cursor  0.7s step-end infinite;
+}
+
+.navbar {
+  background-color: rgba(17,16,9,0.97) !important;
+  border-bottom: 1px solid var(--border2);
+}
+
+.navbar-brand {
+  font-family: 'Oswald', sans-serif !important;
+  font-size: xx-large !important;
+  color: var(--amber) !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  animation: flicker 8s infinite;
+}
+
+.nav-link {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.82rem !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim) !important;
+  transition: color 0.2s;
+}
+
+.nav-link:hover, .nav-link#selected {
+  color: var(--amber) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--border2) !important;
+}
+.navbar-toggler-icon {
+  filter: invert(0.6) sepia(1) saturate(2) hue-rotate(10deg);
 }
 
 
-main {
-    padding-top: 10%;
+main { padding-top: 8%; 
+    animation: flicker 12s infinite;
 }
 
+
+.hero-eyebrow {
+  font-size: 0.8rem;
+  color: var(--amber-dim);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+h1.hero-name {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  line-height: 1.05;
+}
+
+h1.hero-name span { color: var(--amber); }
+
+.hero-desc {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  line-height: 1.8;
+}
+
+
+.btn-outline-primary {
+  color: var(--amber) !important;
+  border-color: var(--amber) !important;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+.btn-outline-primary:hover {
+  background-color: var(--amber) !important;
+  color: #0d0b05 !important;
+}
+
+.btn-outline-dark {
+  color: var(--text-dim) !important;
+  border-color: var(--border2) !important;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+.btn-outline-dark:hover {
+  background-color: var(--surface2) !important;
+  color: var(--amber) !important;
+  border-color: var(--amber) !important;
+}
+
+.btn-outline-secondary {
+  color: var(--text-dim) !important;
+  border-color: var(--border2) !important;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+.btn-outline-secondary:hover {
+  background-color: var(--surface2) !important;
+  color: var(--amber) !important;
+  border-color: var(--amber) !important;
+}
+
+
+article.rounded-3 {
+  background-color: var(--surface) !important;
+  border-color: var(--border2) !important;
+  color: var(--text) !important;
+  border-radius: 2px !important;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+article.rounded-3:hover {
+  background-color: var(--surface2) !important;
+  border-color: var(--amber-dim) !important;
+}
+
+article h2 {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text);
+  font-size: 1.4rem;
+}
+
+article h3 {
+  color: var(--amber-dim);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+article h4 {
+  color: var(--text-faint);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+}
+
+article p, article li {
+  color: var(--text-dim);
+  font-size: 0.88rem;
+  line-height: 1.75;
+}
+
+
+.project-screenshot {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg);
+  border: 1px dashed var(--border2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.project-screenshot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-screenshot-placeholder {
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+.tag {
+  font-size: 0.65rem;
+  background: var(--amber-dark);
+  color: var(--amber);
+  padding: 2px 8px;
+  border: 1px solid var(--border2);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+
+.modal-content {
+  background-color: var(--surface) !important;
+  border: 1px solid var(--border2) !important;
+  border-top: 2px solid var(--amber) !important;
+  border-radius: 2px !important;
+  color: var(--text) !important;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.modal-header { border-bottom: 1px solid var(--border) !important; }
+.modal-footer { border-top: 1px solid var(--border) !important; }
+
+.modal-title {
+  font-family: 'Oswald', sans-serif !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--amber) !important;
+  font-size: 1.4rem;
+}
+
+.modal-subtitle {
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.modal-body p {
+  color: var(--text-dim);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+.modal-screenshot {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg);
+  border: 1px dashed var(--border2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.modal-screenshot img { width: 100%; height: 100%; object-fit: cover; }
+.modal-screenshot-placeholder {
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.btn-close {
+  filter: invert(0.6) sepia(1) saturate(2) hue-rotate(10deg) !important;
+}
+
+
+.contact-label {
+  font-size: 0.72rem;
+  color: var(--amber-dim);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
 
 img {
-    max-width: 80%;
-    max-height: 80%;
+  max-width: 80%;
+  max-height: 80%;
+  filter: sepia(0.25) contrast(1.05);
 }
 
-/*used when a page is selected, colors tab in nav white*/
-#selected {
-    color: white;
+
+footer {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 4rem;
 }
 
+#selected { color: var(--amber) !important; }
+
+
+.carousel {
+  background: var(--bg);
+  border: 1px dashed var(--border2);
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: var(--amber-dim);
+  border: none;
+  opacity: 0.5;
+}
+.carousel-indicators .active {
+  background-color: var(--amber);
+  opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(0.7) sepia(1) saturate(3) hue-rotate(10deg);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 8%;
+  opacity: 0.6;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  opacity: 1;
+}
