@@ -97,7 +97,7 @@
         data-tags="Java,MySQL,AWS,Docker,Kubernetes,JMeter"
         data-link=""
         data-media='[]'>
-        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
         <h2>Fabflix</h2>
         <h3>Full-Stack Movie Platform with Load Testing</h3>
         <h4 style="font-style:italic">Sep 2024 – Dec 2024</h4>
@@ -118,7 +118,7 @@
         data-tags="Python,BeautifulSoup,lxml,PageRank,tf-idf,Inverted Index"
         data-link=""
         data-media='[]'>
-        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
         <h2>Distributed Search Engine</h2>
         <h3>Team of 4</h3>
         <h4 style="font-style:italic">Oct 2023 – Dec 2023</h4>
@@ -139,7 +139,7 @@
         data-tags="Python,Flask,Firebase,React Native,TypeScript,Expo,GPT-4"
         data-link=""
         data-media='[]'>
-        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
         <h2>Kloset</h2>
         <h3>AI-Powered Wardrobe Recommendation App</h3>
         <h4 style="font-style:italic">Jan 2024 – Mar 2024</h4>
@@ -160,7 +160,7 @@
         data-tags="TypeScript,React,Node.js,Express.js,MySQL"
         data-link="https://github.com/PatentedSkinnerBurgers/ZotTier"
         data-media='[]'>
-        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
         <h2>ZotTier</h2>
         <h3>WebJam 2023</h3>
         <h4 style="font-style:italic">Nov 2023</h4>
@@ -185,7 +185,7 @@
         data-tags="C,Memory Management,Systems Programming"
         data-link=""
         data-media='[]'>
-        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
         <h2>Custom Memory Allocator</h2>
         <h3>Systems Programming</h3>
         <h4 style="font-style:italic">May 2023</h4>
@@ -206,7 +206,7 @@
         data-tags="Python,Gradio,Neural Networks,Web Scraping,JSON"
         data-link="https://github.com/AOlson523/PetrGen"
         data-media='[]'>
-        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
         <h2>PetrGen</h2>
         <h3>Hack at UCI 2023</h3>
         <h4 style="font-style:italic">Feb 2023</h4>
@@ -231,7 +231,7 @@
         data-tags="Python,Beautiful Soup,JavaScript,CSS,JSON"
         data-link="https://github.com/ahdelato/ZotHacks-Project-Team-13"
         data-media='[]'>
-        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
+        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
         <h2>UCI Club Directory</h2>
         <h3>ZotHacks 2022</h3>
         <h4 style="font-style:italic">Nov 2022</h4>
@@ -288,12 +288,12 @@
 
       if (media.length === 0) {
         // No media yet — show placeholder as single slide
-        inner.innerHTML = `
-          <div class="carousel-item active">
-            <div class="modal-screenshot">
-              <div class="modal-screenshot-placeholder">[ no media yet ]</div>
-            </div>
-          </div>`;
+        // inner.innerHTML = `
+        //   <div class="carousel-item active">
+        //     <div class="modal-screenshot">
+        //       <!-- <div class="modal-screenshot-placeholder">[ no media yet ]</div> -->
+        //     </div>
+        //   </div>`;
         // Hide prev/next controls when only one slide
         modalEl.querySelectorAll('.carousel-control-prev, .carousel-control-next')
           .forEach(b => b.style.display = 'none');
