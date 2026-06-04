@@ -34,6 +34,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   font-size: larger;
+  animation: flicker 6s;
 }
 
 /* scanline vignette on a single pseudo-element so it doesn't tile awkwardly */
@@ -71,29 +72,12 @@ h1, h2 {
   100% { opacity: 1; }
 }
 
-@keyframes typing {
-  from { width: 0; }
-  to   { width: 100%; }
-}
 
-@keyframes blink-cursor {
-  0%, 100% { border-right-color: var(--amber); }
-  50%      { border-right-color: transparent; }
-}
-
-.typewriter {
-  overflow: hidden;
-  white-space: nowrap;
-  border-right: 2px solid var(--amber); /* the cursor */
-  width: 0;
-  animation:
-    typing        3s steps(30, end) forwards,
-    blink-cursor  0.7s step-end infinite;
-}
 
 .navbar {
   background-color: rgba(17,16,9,0.97) !important;
   border-bottom: 1px solid var(--border2);
+  animation: flicker 6s infinite;
 }
 
 .navbar-brand {
@@ -102,7 +86,6 @@ h1, h2 {
   color: var(--amber) !important;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  animation: flicker 12s infinite;
 }
 
 .nav-link {
@@ -127,13 +110,13 @@ h1, h2 {
 
 
 main { padding-top: 8%; 
-    animation: flicker 12s infinite;
+    /* animation: flicker 15s infinite; */
 }
 
 
 .hero-eyebrow {
   font-size: 0.8rem;
-  color: var(--amber-dim);
+  color: var(--text);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   margin-bottom: 1rem;
@@ -141,15 +124,41 @@ main { padding-top: 8%;
 
 h1.hero-name {
   font-family: 'Oswald', sans-serif;
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-size: clamp(1.4rem, 5cqw, 4.5rem); 
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--text);
   line-height: 1.05;
+  justify-content: center;
 }
 
-h1.hero-name span { color: var(--amber); }
+h1.hero-name span {
+  color: var(--amber); 
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  
+  width: max-content; 
+  
+  font-family: 'Share Tech Mono', monospace; 
+
+  border-right: 0.4em solid var(--amber); 
+  animation:
+    typing     3s steps(29, end) forwards,
+    blink-cursor  0.7s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 29ch; }
+}
+
+@keyframes blink-cursor {
+  0%, 100% { border-right-color: var(--amber); }
+  50%      { border-right-color: transparent; }
+}
+
 
 .hero-desc {
   font-size: 0.95rem;
