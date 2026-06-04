@@ -145,7 +145,7 @@ h1.hero-name span {
 
   border-right: 0.4em solid var(--amber); 
   animation:
-    typing     3s steps(29, end) forwards,
+    typing     2s steps(29, end) forwards,
     blink-cursor  0.7s step-end infinite;
 }
 
