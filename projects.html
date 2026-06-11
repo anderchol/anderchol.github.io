@@ -71,18 +71,18 @@
         data-bs-toggle="modal" data-bs-target="#projectModal"
         data-title="Blossom Data"
         data-subtitle="AI EdTech Platform · Capstone Jan–Jun 2025"
-        data-desc="Architected backend infrastructure managing RDS PostgreSQL schema and processing 100+ complex documents — same pattern used in live-service game telemetry and player-data pipelines. Built Flask middleware and RESTful API endpoints connecting React frontend with OpenAI services, cutting document processing time by 50%. Deployed on AWS supporting 10 concurrent users at 99% uptime via CI/CD pipelines."
-        data-tags="AWS,PostgreSQL,Python,Flask,React,OpenAI,CI/CD"
+        data-desc="Architected backend infrastructure managing RDS PostgreSQL schema and processing 100+ complex documents, similar to patterns used in live-service game telemetry and player-data pipelines. Built Flask middleware and RESTful API endpoints connecting React frontend with OpenAI services, cutting document processing time by 50%. Deployed on AWS supporting 10 concurrent users at 99% uptime via CI/CD pipelines."
+        data-tags="AWS,PostgreSQL,Python,Flask,React,CI/CD"
         data-link=""
-        data-media='[]'>
-        <!-- <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div> -->
+        data-media='[{"type":"youtube","src":"https://www.youtube.com/embed/WwX81pyC7wY?si=5hophybdhNeg6P72","caption":"Blossom Data Demo"}]'>
+        <div class="project-screenshot"><div class="project-screenshot-placeholder">[ screenshot ]</div></div>
         <h2>Blossom Data</h2>
         <h3>AI EdTech Platform — Capstone</h3>
         <h4 style="font-style:italic">Jan 2025 – Jun 2025</h4>
         <p class="text-start">● Architected backend infrastructure managing PostgreSQL schema, cutting document processing time by 50%.<br>
-        ● Built Flask middleware and RESTful API endpoints connecting React frontend with OpenAI services.<br>
+        ● Built Flask middleware and RESTful API endpoints connecting React frontend.<br>
         ● Deployed on AWS at 99% uptime via CI/CD pipelines.</p>
-        <div class="tag-list"><span class="tag">AWS</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">React</span><span class="tag">OpenAI</span></div>
+        <div class="tag-list"><span class="tag">AWS</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">React</span></div>
       </article>
     </div>
     <br><br><br>
@@ -288,12 +288,12 @@
 
       if (media.length === 0) {
         // No media yet — show placeholder as single slide
-        // inner.innerHTML = `
-        //   <div class="carousel-item active">
-        //     <div class="modal-screenshot">
-        //       <!-- <div class="modal-screenshot-placeholder">[ no media yet ]</div> -->
-        //     </div>
-        //   </div>`;
+         inner.innerHTML = `
+           <div class="carousel-item active">
+             <div class="modal-screenshot">
+               <div class="modal-screenshot-placeholder">[ no media yet ]</div>
+             </div>
+           </div>`;
         // Hide prev/next controls when only one slide
         modalEl.querySelectorAll('.carousel-control-prev, .carousel-control-next')
           .forEach(b => b.style.display = 'none');
@@ -315,7 +315,18 @@
                 <source src="${item.src}" type="video/mp4">
                 Your browser does not support the video tag.
               </video>`;
-          } else {
+          } else if (item.type === "youtube") {
+            mediaHtml = `
+              <div style="aspect-ratio:16/9;background:#000;">
+                <iframe src="https://www.youtube.com/embed/WwX81pyC7wY"
+                  class="d-block w-100 h-100"
+                  style="border:none;"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen>
+                </iframe>
+              </div>`
+          }
+            else {
             mediaHtml = `<img src="${item.src}" class="d-block w-100"
               style="aspect-ratio:16/9;object-fit:cover;" alt="${item.caption || card.dataset.title}">`;
           }
@@ -338,6 +349,11 @@
     // Pause any playing videos when modal closes
     modalEl.addEventListener('hide.bs.modal', function() {
       modalEl.querySelectorAll('video').forEach(v => v.pause());
+      modalEl.querySelectorAll('iframe').forEach(f => {
+        try {
+          f.contentWindow.postMessage('{"event":"command","func":"stopVideo","args":""}', '*');
+        } catch(e) {}
+      });
     });
   </script>
 </body>
