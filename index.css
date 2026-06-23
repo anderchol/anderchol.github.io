@@ -6,12 +6,12 @@
   --surface2:  #211f13;
   --border:    #3a3520;
   --border2:   #524e30;
-  --amber:     #e8a030;
+  --amber:     #ffb030;
   --amber-dim: #a06b18;
   --amber-glow:#f5c060;
   --amber-dark:#6b4510;
-  --text:      #f0d890;
-  --text-dim:  #9a8850;
+  --text:      #ffdb6f;
+  --text-dim:  #bba870;
   --text-faint:#5a5030;
 }
 body::before {
