@@ -288,12 +288,12 @@
 
       if (media.length === 0) {
         // No media yet — show placeholder as single slide
-         inner.innerHTML = `
-           <div class="carousel-item active">
-             <div class="modal-screenshot">
-               <div class="modal-screenshot-placeholder">[ no media yet ]</div>
-             </div>
-           </div>`;
+         //inner.innerHTML = `
+           //<div class="carousel-item active">
+             //<div class="modal-screenshot">
+               //<div class="modal-screenshot-placeholder">[ no media yet ]</div>
+             //</div>
+           //</div>`;
         // Hide prev/next controls when only one slide
         modalEl.querySelectorAll('.carousel-control-prev, .carousel-control-next')
           .forEach(b => b.style.display = 'none');
